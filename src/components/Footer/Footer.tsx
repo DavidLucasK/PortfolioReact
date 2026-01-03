@@ -8,6 +8,8 @@ import { useEffect, useState } from "react";
 export default function Footer() {
   const [scrolled, setScrolled] = useState(false);
 
+  const currentYear = new Date().getFullYear();
+
   useEffect(() => {
     const handleScroll = () => {
       if (window.scrollY > 0) {
@@ -36,7 +38,7 @@ export default function Footer() {
           alt="5"
         />
       </a>
-      <p>© 2025 David Lucas. Todos os direitos reservados.</p>
+      <p>© {currentYear} David Lucas. Todos os direitos reservados.</p>
     </div>
   );
 }

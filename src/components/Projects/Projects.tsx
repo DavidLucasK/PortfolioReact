@@ -46,6 +46,9 @@ export default function Projects() {
         <p className={styles.subtitle}>
           Projetos e estudos visuais que demonstram minha abordagem
         </p>
+        <p className={styles.obstitle}>
+          *Alguns projetos de empresas não podem ser mostrados por questões de NDA
+        </p>
         <div className={styles.grid}>
           {projects.map((project, index) => (
             <div key={index} className={styles.card}>

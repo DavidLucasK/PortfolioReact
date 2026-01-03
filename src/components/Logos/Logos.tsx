@@ -12,6 +12,7 @@ import Viracopos from "../../../public/logos/Viracopos.png";
 import JohnDeere from "../../../public/logos/JohnDeere.png";
 import Benfatto from "../../../public/logos/Benfatto.png";
 import SalveUmaCrianca from "../../../public/logos/SalveUmaCrianca.png";
+import Unimed from "../../../public/logos/Unimed.png";
 
 const logos = [
   { src: Thomson, alt: "Thomson Reuters" },
@@ -21,6 +22,7 @@ const logos = [
   { src: Benfatto, alt: "Benfatto" },
   { src: Viracopos, alt: "Viracopos" },
   { src: JohnDeere, alt: "John Deere" },
+  { src: Unimed, alt: "Unimed" },
 ];
 
 export default function LogoCarousel() {

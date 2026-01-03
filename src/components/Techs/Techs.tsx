@@ -6,6 +6,7 @@ import Image from "next/image";
 // Ícones personalizados
 import reactIcon from "../../../public/icons/reactDavid.png";
 import nextIcon from "../../../public/icons/nextjsDavid.png";
+import nestIcon from "../../../public/icons/nestjsDavid.png";
 import tsIcon from "../../../public/icons/typescriptDavid.png";
 import nodeIcon from "../../../public/icons/nodejsDavida.png";
 import csharpIcon from "../../../public/icons/csharpDavid.png";
@@ -14,12 +15,15 @@ import pythonIcon from "../../../public/icons/pythonDavid.png";
 import postgresIcon from "../../../public/icons/postgresqlDavid.png";
 import dockerIcon from "../../../public/icons/docker.png";
 import awsIcon from "../../../public/icons/awsDavid.png";
+import vueIcon from "../../../public/icons/vue.png";
 
 const technologies = [
   { name: "React", icon: reactIcon },
-  { name: "Next.js", icon: nextIcon },
+  { name: "NextJS", icon: nextIcon },
+  { name: "VueJS", icon: vueIcon },
+  { name: "NestJS", icon: nestIcon },
   { name: "TypeScript", icon: tsIcon },
-  { name: "Node.js", icon: nodeIcon },
+  { name: "Node", icon: nodeIcon },
   { name: "C#", icon: csharpIcon },
   { name: ".NET", icon: dotnetIcon },
   { name: "Python", icon: pythonIcon },
