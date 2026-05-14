@@ -16,6 +16,7 @@ import postgresIcon from "../../../public/icons/postgresqlDavid.png";
 import dockerIcon from "../../../public/icons/docker.png";
 import awsIcon from "../../../public/icons/awsDavid.png";
 import vueIcon from "../../../public/icons/vue.png";
+import gcpIcon from "../../../public/icons/GCP.png";
 
 const technologies = [
   { name: "React", icon: reactIcon },
@@ -29,6 +30,7 @@ const technologies = [
   { name: "Python", icon: pythonIcon },
   { name: "PostgreSQL", icon: postgresIcon },
   { name: "Docker", icon: dockerIcon },
+  { name: "GCP", icon: gcpIcon },
   { name: "AWS", icon: awsIcon },
 ];
 
